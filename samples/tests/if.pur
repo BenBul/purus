@@ -1,0 +1,58 @@
+int a = 3
+int b = 6
+int c = 9
+int answer = 18
+
+int console = open()
+
+write(console, "IF alwaysTrue\n")
+int alwaysTrue = 1
+if alwaysTrue {
+    write(console, "COND1 OK\n")
+} else {
+    write(console, "ELSE\n")
+}
+
+write(console, "\nIF\n")
+if a*b >= answer {
+    write(console, "COND1 OK\n")
+} else {
+    write(console, "ELSE\n")
+}
+
+write(console, "\nIF FALSE OR TRUE\n")
+if (3 > 20) || a + c > 3 || 3*2 {
+    write(console, "COND1 OK\n")
+} else {
+    write(console, "ELSE\n")
+}
+
+write(console, "\nIF-ELSE\n")
+if a*b > answer {
+    write(console, "COND1 OK\n")
+} else {
+    write(console, "ELSE\n")
+}
+
+write(console, "\nIF-ELSEIF-ELSE\n")
+if a*b != 2 {
+    write(console, "COND1 OK\n")
+} elseif a*b > 3 {
+    write(console, "COND2 OK\n")
+} else {
+    write(console, "ELSE\n")
+}
+
+write(console, "\nIF-ELSEIF-ELSEIF-ELSE\n")
+if a > answer {
+    write(console, "COND1 OK\n")
+} elseif a > b {
+    write(console, "COND2 OK\n")
+} elseif (b > a) && b < a || b > c {
+    write(console, "COND3 OK\n")
+} elseif (a > b || 1) && 5+2 < 50 {
+    write(console, "COND4 OK\n")
+} else {
+    write(console, "ELSE\n")
+}
+

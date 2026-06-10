@@ -1,0 +1,58 @@
+// Basic arithmetic
+int x = 10
+int y = 5
+int sum = x + y
+int diff = x - y
+int prod = x * y
+int quot = x / y
+
+// Open stdout for printing
+int out = open()
+
+write(out, "=== Basic Arithmetic ===\n")
+write(out, "x = ", x, "\n")
+write(out, "y = ", y, "\n")
+write(out, "sum (x + y) = ", sum, "\n")
+write(out, "diff (x - y) = ", diff, "\n")
+write(out, "prod (x * y) = ", prod, "\n")
+write(out, "quot (x / y) = ", quot, "\n")
+
+// Exponentiation
+int power = 2 ** 3
+write(out, "\n=== Exponentiation ===\n")
+write(out, "2 ** 3 = ", power, "\n")
+
+// Complex expression with parentheses
+int complex = (x + y) * 2 - 10 / 2
+write(out, "\n=== Complex Expression ===\n")
+write(out, "(x + y) * 2 - 10 / 2 = ", complex, "\n")
+
+// Postfix operations
+int counter = 0
+counter++
+counter++
+int oldValue = counter++
+write(out, "\n=== Postfix Operations ===\n")
+write(out, "oldValue (before last ++): ", oldValue, "\n")
+write(out, "counter (after last ++): ", counter, "\n")
+
+// String operations
+string name = "World"
+string greeting = "Hello, " + name
+write(out, "\n=== String Operations ===\n")
+write(out, greeting, "!\n")
+
+// Type conversion
+string numStr = "42"
+int converted = int(numStr)
+string back = string(converted + 8)
+write(out, "\n=== Type Conversion ===\n")
+write(out, "String \"42\" -> int: ", converted, "\n")
+write(out, "int 42 + 8 -> string: ", back, "\n")
+
+// Variable reassignment
+x = x + 1
+y = y * 2
+write(out, "\n=== Variable Reassignment ===\n")
+write(out, "x after x = x + 1: ", x, "\n")
+write(out, "y after y = y * 2: ", y, "\n")

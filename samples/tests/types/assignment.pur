@@ -1,0 +1,9 @@
+int out = open()
+int x = 10
+write(out, "init=", x, "\n")
+
+x = x + 5
+write(out, "add=", x, "\n")
+
+x = x * 2
+write(out, "mul=", x, "\n")

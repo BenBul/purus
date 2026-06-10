@@ -1,0 +1,7 @@
+int out = open()
+int x = 10
+write(out, "init=", x, "\n")
+
+// should crash
+x = "15"
+int x = 16

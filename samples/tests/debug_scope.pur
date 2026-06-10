@@ -1,0 +1,12 @@
+int console = open()
+int a = 5
+int i = 0
+
+while i < 2 {
+    write(console, "Before: a=" + a + "\n")
+    a = a + 1
+    write(console, "After: a=" + a + "\n")
+    i++
+}
+
+write(console, "Final a=" + a + "\n")

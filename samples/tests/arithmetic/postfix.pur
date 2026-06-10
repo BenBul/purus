@@ -1,0 +1,15 @@
+int out = open()
+int counter = 0
+
+// Basic increment
+counter++
+write(out, "start=", counter, "\n") // 1
+
+// Postfix returns old value, then increments
+int oldValue = counter++
+write(out, "captured=", oldValue, "\n") // 1
+write(out, "current=", counter, "\n") // 2
+
+// Decrement
+counter--
+write(out, "decremented=", counter, "\n") // 1

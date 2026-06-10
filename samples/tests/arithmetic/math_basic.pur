@@ -1,0 +1,8 @@
+int x = 10
+int y = 5
+int out = open()
+
+write(out, "sum=", x + y, "\n")
+write(out, "diff=", x - y, "\n")
+write(out, "prod=", x * y, "\n")
+write(out, "quot=", x / y, "\n")

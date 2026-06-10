@@ -1,0 +1,25 @@
+// Simple calculator using readLine() - like Python's input()
+
+int stdin = 0
+int stdout = 1
+
+write(stdout, "=== Simple Calculator ===\n")
+
+write(stdout, "Enter first number: ")
+string num1Str = readLine()
+int num1 = int(num1Str)
+
+write(stdout, "Enter second number: ")
+string num2Str = readLine(stdin)
+int num2 = int(num2Str)
+
+int sum = num1 + num2
+int difference = num1 - num2
+int product = num1 * num2
+int quotient = num1 / num2
+
+write(stdout, "\nResults:\n")
+write(stdout, num1, " + ", num2, " = ", sum, "\n")
+write(stdout, num1, " - ", num2, " = ", difference, "\n")
+write(stdout, num1, " * ", num2, " = ", product, "\n")
+write(stdout, num1, " / ", num2, " = ", quotient, "\n")

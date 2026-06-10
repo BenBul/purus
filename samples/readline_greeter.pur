@@ -1,0 +1,17 @@
+// Interactive greeter using readLine() - like Python's input()
+
+int stdin = 0
+int stdout = 1
+
+write(stdout, "What is your name? ")
+string name = readLine(stdin)
+
+write(stdout, "How old are you? ")
+string ageStr = readLine(stdin)
+int age = int(ageStr)
+
+write(stdout, "\nHello, ", name, "!\n")
+write(stdout, "You are ", age, " years old.\n")
+
+int nextYear = age + 1
+write(stdout, "Next year you will be ", nextYear, " years old.\n")

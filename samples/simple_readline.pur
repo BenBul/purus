@@ -1,0 +1,9 @@
+// Simple readline example - like Python's input()
+
+int stdin = 0
+int stdout = 1
+
+write(stdout, "Enter your name: ")
+string name = readLine(stdin)
+
+write(stdout, "Hello, ", name, "!\n")

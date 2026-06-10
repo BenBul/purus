@@ -1,0 +1,11 @@
+int console = open()
+int outerVar = 100
+write(console, "Outer var: " + outerVar + "\n")
+
+fun testScope(): int {
+    int outerVar = 50
+    return outerVar
+}
+
+int result = testScope()
+write(console, "This should not print\n")

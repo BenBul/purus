@@ -1,0 +1,16 @@
+
+
+fun a(): void
+{
+    write(1, "HELLO")
+
+    exit()
+
+    write(1, "AAAA")
+}
+
+a()
+
+
+
+

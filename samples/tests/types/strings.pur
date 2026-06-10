@@ -1,0 +1,19 @@
+int out = open()
+
+// String concatenation
+string name = "World"
+string greeting = "Hello, " + name + "!"
+write(out, greeting, "\n")
+
+// Type Conversion
+string numStr = "42"
+int converted = int(numStr)
+write(out, "int val=", converted, "\n")
+
+// Math on converted value
+int result = converted + 8
+write(out, "math=", result, "\n")
+
+// Back to string
+string back = string(result)
+write(out, "string val=", back, "\n")

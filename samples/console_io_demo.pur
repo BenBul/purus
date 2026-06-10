@@ -1,0 +1,31 @@
+// Console I/O demonstration
+
+int stdin = 0
+int stdout = 1
+
+write(stdout, "=== Console I/O Demo ===\n")
+
+// Test 1: Simple echo
+write(stdout, "Test 1: Reading input\n")
+write(stdout, "Type 'hello' (5 chars): ")
+string input1 = read(stdin, 5)
+write(stdout, "\nYou typed: ", input1, "\n\n")
+
+// Test 2: Read and process number
+write(stdout, "Test 2: Number processing\n")
+write(stdout, "Enter a number (max 3 digits): ")
+string numStr = read(stdin, 3)
+write(stdout, "\n")
+
+int num = int(numStr)
+int squared = num ** 2
+write(stdout, "Your number: ", num, "\n")
+write(stdout, "Squared: ", squared, "\n\n")
+
+// Test 3: Interactive greeting
+write(stdout, "Test 3: Interactive greeting\n")
+write(stdout, "What's your name? (max 10 chars): ")
+string name = read(stdin, 10)
+write(stdout, "\nHello, ", name, "! Nice to meet you.\n")
+
+write(stdout, "\n=== Demo Complete ===\n")

@@ -1,0 +1,21 @@
+int a = 0
+int b = 0
+int console = open()
+while a < 10 || b < 20 {
+    a = a + 1
+    b = b + 2
+    write(console, "a=" + a + " b=" + b + "\n")
+}
+
+// Fibonacci
+int targetNumber = 10
+a = 0
+b = 1
+int count = 2
+while count <= targetNumber {
+    int next_fib = a + b
+    a = b
+    b = next_fib
+    count = count + 1
+}
+write(console, targetNumber + "th Fibonacci number is " + b + "\n")

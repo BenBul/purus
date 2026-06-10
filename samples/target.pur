@@ -1,0 +1,69 @@
+// TODO: Fibonacci sekos generavimas rekursiniu būdu bei naudojant for-ciklą, rezultatų spausdinimas ekrane ir faile
+
+int consoleDes = open()
+int resFileDes = open("result.txt")
+
+// Unless marked with @, variables HAVE TO BE SAFE
+fun fibonacci_recursive(n: int): int {
+    if n <= 0 {
+        return 0
+    } elseif n == 1 {
+        return 1
+    } else {
+        return fibonacci_recursive(n - 1) + fibonacci_recursive(n - 2)
+    }
+}
+
+fun expect_unsafe(n: @int): @int {
+    return n
+}
+
+fun fibonacci_iterative(n: int): int {
+    if n <= 0 {
+        return 0
+    }
+    if n == 1 {
+        return 1
+    }
+
+    int a = 0
+    int b = 1
+    int count = 2
+
+    int next_fib = -1
+    while count <= n {
+        next_fib = a + b
+        a = b
+        b = next_fib
+        count = count + 1
+    }
+
+    return b
+}
+
+// TODO: read from file
+
+write(consoleDes, "--- Specify a fibonacci number ---\n")
+
+string value = readLine()
+int N = int(value)
+
+int ab = expect_unsafe(N)
+
+N = untaint(N)
+
+write(consoleDes, "--- Calculating the " + N + "th Fibonacci number ---\n")
+write(resFileDes, "--- Calculating the " + N + "th Fibonacci number ---\n")
+
+// Recursive
+int result_rec = fibonacci_recursive(N)
+write(consoleDes, "Recursive Result (fib(" + N + ")): " + result_rec + "\n")
+write(resFileDes, "Recursive Result (fib(" + N + ")): " + result_rec + "\n")
+
+// Iterative
+int result_iter = fibonacci_iterative(N)
+write(consoleDes, "Iterative Result (fib(" + N + ")): " + result_iter + "\n")
+write(resFileDes, "Iterative Result (fib(" + N + ")): " + result_iter + "\n")
+
+close(consoleDes)
+close(resFileDes)

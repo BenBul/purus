@@ -1,0 +1,58 @@
+// Test file I/O operations
+
+int console = open()
+write(console, "Starting file I/O tests...\n")
+
+// Test 1: Write to a file
+write(console, "Test 1: Writing to file...\n")
+int fd1 = open("test_output.txt")
+write(fd1, "Hello, World!\n")
+write(fd1, "This is line 2\n")
+write(fd1, "Number: ", 42, "\n")
+close(fd1)
+write(console, "Test 1: Complete\n")
+
+// Test 2: Read from a file
+write(console, "Test 2: Reading from file...\n")
+int fd2 = open("test_output.txt")
+string data1 = read(fd2, 14)
+write(console, "Read: ", data1)
+string data2 = read(fd2, 15)
+write(console, "Read: ", data2)
+close(fd2)
+write(console, "Test 2: Complete\n")
+
+// Test 3: Write and read numbers
+write(console, "Test 3: Numbers in file...\n")
+int fd3 = open("numbers.txt")
+write(fd3, "123")
+close(fd3)
+
+int fd4 = open("numbers.txt")
+string numStr = read(fd4, 3)
+int num = int(numStr)
+int result = num * 2
+write(console, "Read number: ", num, ", doubled: ", result, "\n")
+close(fd4)
+write(console, "Test 3: Complete\n")
+
+// Test 4: Multiple file operations
+write(console, "Test 4: Multiple files...\n")
+int fileA = open("fileA.txt")
+int fileB = open("fileB.txt")
+write(fileA, "Content A")
+write(fileB, "Content B")
+close(fileA)
+close(fileB)
+
+int fileA2 = open("fileA.txt")
+int fileB2 = open("fileB.txt")
+string contentA = read(fileA2, 9)
+string contentB = read(fileB2, 9)
+write(console, "File A: ", contentA, "\n")
+write(console, "File B: ", contentB, "\n")
+close(fileA2)
+close(fileB2)
+write(console, "Test 4: Complete\n")
+
+write(console, "\nAll file I/O tests completed!\n")

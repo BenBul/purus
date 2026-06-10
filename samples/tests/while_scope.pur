@@ -1,0 +1,12 @@
+int console = open()
+
+int a = 0
+int b = 1
+int i = 1 
+while i <= 15 {
+    write(console, i + "th Fibonacci number is " + b + "\n")
+    int next_fib = a + b
+    a = b
+    b = next_fib
+    i++
+}

@@ -1,0 +1,45 @@
+string name = "Dominykas"
+
+int consoleDescriptor = open()
+int fileDescriptor = open("failas.txt")
+
+write(consoleDescriptor, "Hello, " + name)
+
+int r = 10
+r++
+r--
+int res = r*2 + 30 / 2 ** 3
+
+string data = read(fileDescriptor, 10)
+int result = res * int(data)
+
+write(consoleDescriptor, "RESULT: " + string(result))
+
+int summer = 0
+while summer < 20 {
+    summer = summer + 1
+}
+
+while summer != 0 {
+    summer = 1
+}
+
+fun methodName(valueName: int): int {
+    int result = valueName * 2
+    return result
+}
+
+fun methodTainted(valueName: @int): @int {
+    return valueName * 2
+}
+
+methodTainted(summer)
+
+if summer > 10 {
+    write(consoleDescriptor, "IMPOSSIBLE")
+} else {
+    write(consoleDescriptor, "MAYBE POSSIBLE")
+}
+// comment
+close(consoleDescriptor) // comment
+close(fileDescriptor)

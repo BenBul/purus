@@ -1,0 +1,14 @@
+int console = open()
+int outerVar = 100
+write(console, "Outer var before function: " + outerVar + "\n")
+
+fun testScope(): int {
+    int localVar = 50
+    write(console, "Local var in function: " + localVar + "\n")
+    write(console, "Outer var in function: " + outerVar + "\n")
+    return localVar + outerVar
+}
+
+int result = testScope()
+write(console, "Result from function: " + result + "\n")
+write(console, "Outer var after function: " + outerVar + "\n")
